@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-label="dsh-timed-send">
+  <defs>
+    <linearGradient id="ts" x1="7" y1="6" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+  <circle cx="18" cy="18" r="12.2" stroke="url(#ts)" stroke-width="2.6"/>
+  <path d="M18 11.4V18.4L23 21.4" stroke="url(#ts)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

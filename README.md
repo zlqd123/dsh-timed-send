@@ -7,6 +7,9 @@
 - 点确认后**不发送**，只是登记成待发任务；到点才真正发出，所以可以同时挂多条。
 - 浏览器关掉也不影响：定时器在 Host 进程里，任务落盘到 `~/.dsh/data/scheduled-send/tasks.json`；DSH 重启后会补发停机期间到期的任务。
 
+> **支持 Web 与 Desktop**：两端共用同一套 Web 客户端组合；Desktop 的 `desktop` profile 需单独安装本插件。
+> 插件 logo 为 `icon.svg`，配套的多尺寸 PNG / ICO 在 `assets/logo-*`。
+
 ## 界面
 
 | 位置 | 内容 |
